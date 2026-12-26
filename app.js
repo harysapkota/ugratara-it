@@ -275,3 +275,21 @@ document.querySelectorAll('[data-booking]').forEach(function(form){form.addEvent
     setTimeout(function(){location.href=href;},320);
   });
 })();
+
+/* Theme toggle */
+(function(){
+  var btn=document.querySelector('[data-theme-toggle]');if(!btn)return;
+  function apply(t){
+    document.documentElement.dataset.theme=t;
+    var light=t==='light';
+    btn.querySelector('.theme-icon').textContent=light?'☾':'☀';
+    btn.setAttribute('aria-pressed',light?'true':'false');
+    btn.setAttribute('aria-label',light?'Switch to dark navy theme':'Switch to light theme');
+    var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content',light?'#F8F7F4':'#101C32');
+  }
+  apply(document.documentElement.dataset.theme==='light'?'light':'dark');
+  btn.addEventListener('click',function(){
+    var next=document.documentElement.dataset.theme==='light'?'dark':'light';
+    apply(next);try{localStorage.setItem('ugratara-theme',next)}catch(e){}
+  });
+})();

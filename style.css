@@ -234,3 +234,31 @@ footer::after{background:linear-gradient(90deg,transparent,var(--gold),#fff3d6,v
  .cursor-glow,.trail-dot,.section-canvas{display:none!important}
  .js .section:not(.inview) h2,.js .section:not(.inview) .lead{opacity:1;transform:none}
 }
+
+/* Theme toggle: dark = current midnight navy/champagne gold logo colours;
+   light = alabaster/soft white, deep navy text, champagne gold accents */
+.theme-toggle{width:44px;height:44px;min-width:44px;border-radius:50%;border:1px solid rgba(214,182,109,.65);background:rgba(214,182,109,.14);color:var(--gold);font-size:1.15rem;cursor:pointer;display:grid;place-items:center;transition:transform .35s var(--ease),background .35s,color .35s}
+.theme-toggle:hover{transform:rotate(18deg) scale(1.08);background:var(--gold);color:var(--navy)}
+.theme-toggle:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+html[data-theme="light"]{--paper:#F8F7F4;--mist:#F1F3F6;--ink:#162B48;--muted:#52637a;--line:rgba(22,43,72,.16);--glass:rgba(255,255,255,.82);--shadow:0 24px 60px -24px rgba(22,43,72,.22)}
+html[data-theme="light"] body{background:linear-gradient(180deg,#F8F7F4,#FAFAF8 45%,#F1F3F6);color:#162B48}
+html[data-theme="light"] .nav{color:#162B48}
+html[data-theme="light"] .nav.scrolled{background:rgba(248,247,244,.92);box-shadow:0 1px 0 rgba(214,182,109,.55),0 18px 40px -24px rgba(22,43,72,.35)}
+html[data-theme="light"] .brand{color:#101C32}
+html[data-theme="light"] .nav nav a{color:rgba(22,43,72,.82)}
+html[data-theme="light"] .nav nav a:hover{color:#101C32}
+html[data-theme="light"] .clock{color:rgba(22,43,72,.65)}
+html[data-theme="light"] .menu-btn{background:rgba(22,43,72,.06);color:#162B48}
+html[data-theme="light"] .hero{background:radial-gradient(900px 500px at 85% -10%,rgba(214,182,109,.35),transparent 60%),linear-gradient(160deg,#F8F7F4,#FAFAF8 55%,#EDEFF3);color:#101C32}
+html[data-theme="light"] .hero h1,html[data-theme="light"] h1,html[data-theme="light"] h2{color:#101C32}
+html[data-theme="light"] .sub,html[data-theme="light"] .trust{color:#3d4f6b}
+html[data-theme="light"] .btn-ghost{color:#162B48;border-color:rgba(22,43,72,.35);background:rgba(255,255,255,.55)}
+html[data-theme="light"] .card,html[data-theme="light"] .invoice,html[data-theme="light"] .extract,html[data-theme="light"] .estimator{background:rgba(255,255,255,.88);color:#162B48;border-color:rgba(214,182,109,.45)}
+html[data-theme="light"] footer{background:linear-gradient(160deg,#F1F3F6,#F8F7F4);color:#162B48}
+html[data-theme="light"] footer .brand{color:#101C32}
+html[data-theme="light"] .orb{opacity:.35}
+html[data-theme="light"] .brand img{box-shadow:0 0 0 2px rgba(214,182,109,.8),0 10px 24px -10px rgba(22,43,72,.45);border-radius:50%}
+@media(max-width:760px){.theme-toggle{width:40px;height:40px;min-width:40px}.nav-right{gap:8px}}
+html[data-theme="light"] .invoice h3{color:#101C32}
+html[data-theme="light"] .estimator select,html[data-theme="light"] .estimator input,html[data-theme="light"] .estimator textarea{background:#fff;color:#162B48;border-color:rgba(22,43,72,.25)}
+html[data-theme="light"] .marquee{background:linear-gradient(90deg,#F8F7F4,#F1F3F6,#F8F7F4)}
