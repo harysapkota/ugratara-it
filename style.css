@@ -140,3 +140,5 @@ footer .brand{display:flex}
   .js .reveal,.js .hero-in>*{opacity:1;transform:none}
   .contours{animation:none}
 }
+.brand img{border-radius:50%;object-fit:cover;flex:0 0 auto;box-shadow:0 0 0 1px rgba(214,182,109,.45)}
+@media(max-width:560px){.brand img{width:44px!important;height:44px!important}.brand{font-size:1.12rem}}
